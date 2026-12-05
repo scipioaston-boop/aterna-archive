@@ -1,0 +1,40 @@
+/* Motion follows the reader's input. */
+.chapter-links a, .source-grid a, .actions a, .chapter-rail a,
+.related a, .pager a, #results a {
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.source-grid a:is(:hover, :focus-visible),
+.related a:is(:hover, :focus-visible),
+.pager a:is(:hover, :focus-visible) {
+  background-color: #e1ebf3;
+}
+.node-detail .clock-note { color: #c3d4e2; }
+.graph-panel .edge { transition: stroke 150ms ease, stroke-width 150ms ease; }
+.graph-panel .node text { paint-order: stroke; stroke: #f8fafc; stroke-width: 3px; }
+.graph-panel .node:focus-visible circle { stroke: #193449; stroke-width: 4px; }
+@media (prefers-reduced-motion: no-preference) {
+  dialog[open] { animation: panel-enter 160ms ease-out; }
+  dialog[open]::backdrop { animation: backdrop-enter 150ms ease-out; }
+  .chapter:target > h3 { animation: section-arrival 1s ease-out; }
+  #progress { transition: width 100ms linear; }
+  @keyframes panel-enter {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes backdrop-enter { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes section-arrival {
+    from { background-color: #cbdff1; } to { background-color: transparent; }
+  }
+}
+@media print { #progress { display: none; } }
+
+/* Keep browser navigation, history and deep links native during page changes. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  main { animation: archive-arrive 280ms cubic-bezier(.18,.72,.24,1); }
+  .topbar::after { content:""; position:absolute; left:0; right:0; bottom:-1px; height:2px; background:#418ca8; transform-origin:left; opacity:0; animation:archive-sweep 340ms ease-out; pointer-events:none; }
+  @keyframes archive-arrive { from { opacity:.45; transform:translateX(10px); } to { opacity:1; transform:none; } }
+  @keyframes archive-sweep { 0% {opacity:.85;transform:scaleX(0);} 80% {opacity:.7;transform:scaleX(1);} 100% {opacity:0;transform:scaleX(1);} }
+  .topbar nav a { position:relative; }
+  .topbar nav a::after { content:""; position:absolute; left:0; right:0; bottom:-5px; height:2px; background:#418ca8; transform:scaleX(0); transform-origin:left; transition:transform 160ms ease-out; }
+  .topbar nav a:is(:hover,:focus-visible)::after { transform:scaleX(1); }
+}

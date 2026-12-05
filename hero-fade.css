@@ -1,0 +1,55 @@
+/* 进入资料库后：环形封面沉为虚化背景 */
+.orbit-cover {
+  position: sticky;
+  top: 78px;
+  z-index: 0;
+}
+
+/* 内容层压在封面之上，并留出半透明，让虚化的环透出来 */
+#archive-intro,
+.intro-strip,
+.catalog {
+  position: relative;
+  z-index: 1;
+}
+#archive-intro,
+.catalog {
+  background: rgba(231, 237, 241, .34);
+}
+.intro-strip {
+  background: rgba(249, 251, 252, .42);
+}
+
+.orbit-cover .orbit-system,
+.orbit-cover .cover-type,
+.orbit-cover .cover-head,
+.orbit-cover .cover-foot {
+  transition: opacity .15s linear, filter .15s linear;
+}
+
+/* 滚动越深，环越虚但保持清楚可见，让旋转的环留在背景里 */
+.orbit-cover .orbit-system {
+  opacity: calc(1 - var(--fade, 0) * .15);
+  filter: blur(calc(var(--fade, 0) * 9px));
+}
+.orbit-cover .cover-type {
+  opacity: calc(1 - var(--fade, 0) * 1.6);
+  filter: blur(calc(var(--fade, 0) * 6px));
+}
+.orbit-cover .cover-head,
+.orbit-cover .cover-foot {
+  opacity: calc(1 - var(--fade, 0) * 3);
+}
+/* 淡出后不再拦截点击（只在还没退场时可点） */
+.orbit-cover.hero-faded .cover-head,
+.orbit-cover.hero-faded .cover-foot {
+  pointer-events: none;
+}
+.orbit-cover .cover-sheet {
+  opacity: calc(1 - var(--fade, 0) * .75);
+}
+
+html {
+  scrollbar-gutter: stable;
+  scroll-behavior: smooth;
+}

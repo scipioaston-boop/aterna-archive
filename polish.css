@@ -1,0 +1,107 @@
+/* ─────────────────────────────────────────────
+   视觉打磨 · 只改观感，不动结构
+   ───────────────────────────────────────────── */
+:root{
+  --ease: cubic-bezier(.4, 0, .2, 1);
+  --shadow-sm: 0 1px 2px rgba(21, 53, 77, .06), 0 4px 12px rgba(21, 53, 77, .05);
+  --shadow-md: 0 2px 6px rgba(21, 53, 77, .08), 0 14px 34px rgba(21, 53, 77, .10);
+}
+html{
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+::selection{ background: rgba(22, 91, 212, .16); }
+
+/* —— 顶栏 —— */
+.topbar{
+  background: rgba(249, 251, 252, .82);
+  backdrop-filter: blur(16px) saturate(150%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  box-shadow: 0 1px 0 rgba(21, 53, 77, .08), 0 6px 24px rgba(21, 53, 77, .04);
+}
+.brand{ letter-spacing: -.035em; }
+.brand span{ letter-spacing: .1em; color: var(--muted); }
+.topbar nav a{ position: relative; padding-bottom: 4px; }
+.topbar nav a::after{
+  content: ""; position: absolute; left: 0; right: 100%; bottom: 0;
+  height: 2px; background: var(--blue); border-radius: 2px;
+  transition: right .3s var(--ease);
+}
+.topbar nav a:hover::after{ right: 0; }
+
+/* —— 按钮 —— */
+.primary{ transition: transform .2s var(--ease), box-shadow .2s var(--ease), background .2s; }
+.primary:hover{ transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.search-open{ transition: border-color .2s, box-shadow .2s, background .2s; }
+.search-open:hover{ border-color: var(--blue); box-shadow: 0 0 0 4px rgba(22, 91, 212, .10); }
+
+/* —— 首屏导语 —— */
+.archive-intro h2{ letter-spacing: -.02em; }
+.archive-intro em{ color: #4c708c; }
+
+/* —— 章节侧栏 —— */
+.chapter-rail a{
+  display: block;
+  padding: .5rem 12px .5rem 0;
+  border-left: 2px solid transparent;
+  transition: color .2s, border-color .2s, padding-left .2s, background .2s;
+}
+.chapter-rail a:hover{
+  color: var(--ink);
+  border-left-color: var(--blue);
+  padding-left: 10px;
+  background: linear-gradient(90deg, rgba(22, 91, 212, .05), transparent);
+}
+
+/* —— 章节条目 —— */
+.chapter-links a{ transition: background .2s, padding-left .2s, color .2s; }
+.chapter-links a:hover{ background: rgba(22, 91, 212, .045); padding-left: 12px; color: var(--blue); }
+.chapter-links a span{ opacity: .55; transition: opacity .2s, transform .2s; }
+.chapter-links a:hover span{ opacity: 1; transform: translateX(3px); }
+
+/* —— 目录标题 / 输入 —— */
+.eyebrow{ letter-spacing: .2em; }
+#filter{ transition: border-color .2s, box-shadow .2s; }
+#filter:focus{ outline: none; border-color: var(--blue); box-shadow: 0 0 0 4px rgba(22, 91, 212, .12); }
+
+/* —— 表格 —— */
+th{ letter-spacing: .05em; }
+table tr{ transition: background .18s; }
+table tr:hover{ background: rgba(22, 91, 212, .035); }
+
+/* —— 面板 / 卡片 —— */
+.graph-panel, .source-grid a, .chapter{ transition: box-shadow .2s, border-color .2s; }
+.graph-panel:hover, .source-grid a:hover{ box-shadow: var(--shadow-sm); border-color: rgba(22, 91, 212, .35); }
+
+/* —— 条目页正文 —— */
+.page h1, .content h1, .content h2{ letter-spacing: -.01em; }
+.content a{ text-decoration-color: rgba(22, 91, 212, .35); text-underline-offset: 2px; }
+.content blockquote{ border-left: 3px solid var(--line); }
+.related a{ transition: border-color .2s, box-shadow .2s, transform .2s; }
+.related a:hover{ transform: translateY(-1px); box-shadow: var(--shadow-sm); }
+
+/* —— 焦点 —— */
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, summary:focus-visible{
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+/* —— 滚动条 —— */
+*{ scrollbar-width: thin; scrollbar-color: rgba(21, 53, 77, .25) transparent; }
+::-webkit-scrollbar{ width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb{
+  background: rgba(21, 53, 77, .22);
+  border-radius: 8px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover{ background: rgba(21, 53, 77, .38); background-clip: content-box; }
+
+/* —— 减少动态 —— */
+@media (prefers-reduced-motion: reduce){
+  *{ scroll-behavior: auto !important; }
+  .topbar nav a::after, .primary, .search-open,
+  .chapter-rail a, .chapter-links a, .related a, .graph-panel, .source-grid a{ transition: none; }
+}

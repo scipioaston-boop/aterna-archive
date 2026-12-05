@@ -1,0 +1,82 @@
+.orbit-cover {
+  --header-size: 78px;
+  --inset: clamp(16px, 3.2vw, 56px);
+  --ink-blue: #203f54;
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  height: calc(100vh - var(--header-size));
+  height: calc(100svh - var(--header-size));
+  min-height: 235px;
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  padding: clamp(16px, 2.8vh, 32px) var(--inset);
+  color: var(--ink-blue);
+  background: radial-gradient(ellipse at 48% 40%, #f3f7f9 0%, #e2ecf2 56%, #d2e1eb 100%);
+  border-bottom: 1px solid #acbfcc;
+}
+.cover-sheet {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: linear-gradient(#6b8da211 1px, transparent 1px), linear-gradient(90deg, #6b8da211 1px, transparent 1px);
+  background-size: clamp(32px, 3.6vw, 62px) clamp(32px, 3.6vw, 62px);
+  background-position: center;
+}
+.cover-sheet::before, .cover-sheet::after {
+  content: "";
+  position: absolute;
+  top: 18%; bottom: 18%;
+  width: 5px;
+  background: repeating-linear-gradient(0deg, #65869e70 0 1px, transparent 1px 15px);
+}
+.cover-sheet::before { left: var(--inset); }
+.cover-sheet::after { right: var(--inset); }
+.cover-head, .cover-foot { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: .7rem; }
+.cover-head > span, .cover-foot p { font-size: clamp(.8rem, 1vw, .95rem); letter-spacing: .17em; color: #466378; margin: 0; }
+.cover-foot a, .orbit-toggle { display: inline-flex; align-items: center; justify-content: center; gap: .7rem; color: var(--ink-blue); }
+.cover-foot a { font-weight: 600; font-size: .95rem; text-decoration: none; border-bottom: 1px solid #69879a; padding: .4rem 0; }
+.cover-foot a span { font-size: 1.15em; }
+.orbit-toggle { padding: .45rem .6rem; background: transparent; border: 1px solid transparent; font: inherit; font-size: .83rem; cursor: pointer; }
+.orbit-toggle:hover, .orbit-toggle:focus-visible { border-color: #94aeba; }
+.orbit-toggle[hidden] { display: none; }
+.orbit-toggle i { width: 9px; height: 10px; border-inline: 2px solid currentColor; }
+.orbit-toggle[data-paused] i { height: 0; width: 0; border: 5px solid transparent; border-left: 8px solid currentColor; border-right: 0; }
+.orbit-field { position: relative; min-height: 0; display: grid; place-items: center; container-type: size; }
+.orbit-system {
+  position: absolute;
+  width: min(85vw, 80vh); aspect-ratio: 1;
+  width: min(92cqw, 112cqh);
+  pointer-events: none;
+}
+.orbit-track { position: absolute; top: 50%; left: 50%; border: 1px solid var(--stroke); border-radius: 50%; transform: translate(-50%, -50%) rotate(var(--angle)); }
+.orbit-track.outer { --angle: -32deg; --stroke: #819eaf; --period: 84s; width: 104%; height: 50%; }
+.orbit-track.meridian { --angle: 54deg; --stroke: #54778f; --period: 69s; width: 86%; height: 60%; }
+.orbit-track.equator { --angle: -24deg; --stroke: #376f91; --period: 52s; width: 81%; height: 33%; }
+.orbit-track i { position: absolute; top: 50%; right: 0; width: 5px; aspect-ratio: 1; border-radius: 50%; background: var(--stroke); transform: translate(50%, -50%); }
+.meridian i { right: auto; left: 0; transform: translate(-50%, -50%); }
+.cover-type { position: relative; text-align: center; pointer-events: none; }
+.cover-type h1 { color: #203d50; font: 400 clamp(3.3rem, 9vw, 10rem)/.95 Georgia, 'Times New Roman', serif; margin: 0; letter-spacing: .17em; text-indent: .17em; }
+.cover-type p { margin: clamp(10px, 2vh, 24px) 0 0; font: 400 clamp(.7rem, 1.1vw, 1.04rem)/1.2 Consolas, monospace; letter-spacing: .32em; text-indent: .32em; }
+.archive-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 8vw; padding: clamp(48px, 7vw, 110px) 6vw; scroll-margin-top: 80px; }
+.archive-intro h2 { margin: 0; font-weight: 600; font-size: clamp(2rem, 3.6vw, 4rem); line-height: 1.3; }
+.archive-intro em { color: #54758e; font-style: normal; }
+.archive-intro .hero-copy { margin-top: 0; }
+@media screen and (prefers-reduced-motion: no-preference) {
+  .orbit-track { animation: ultima-precession var(--period) linear infinite; }
+  .orbit-track.meridian { animation-direction: reverse; }
+  .orbit-cover[data-resting] .orbit-track { animation-play-state: paused; }
+  @keyframes ultima-precession {
+    from { transform: translate(-50%, -50%) rotate(var(--angle)); }
+    to { transform: translate(-50%, -50%) rotate(calc(var(--angle) + 1turn)); }
+  }
+}
+@media(max-width: 720px) {
+  .orbit-cover { --header-size: 72px; }
+  .cover-type h1 { font-size: clamp(2.9rem, 12vw, 5.4rem); }
+  .cover-head > span,.cover-foot p { letter-spacing: .08em; }
+  .archive-intro { grid-template-columns: 1fr; gap: 1.4rem; }
+}
+@media print { .orbit-cover { display: block; background: white; height: auto; min-height: 0; padding: 25px 0; } .cover-sheet,.orbit-system,.cover-head,.cover-foot { display: none; } .archive-intro { display: block; padding: 0; } }

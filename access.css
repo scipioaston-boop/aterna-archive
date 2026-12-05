@@ -1,0 +1,132 @@
+/* ─────────────────────────────────────────────
+   埃特曼南基塔 · 信息查阅终端（浅色版）
+   圆形进度环 + 与页面一致的主色调
+   ───────────────────────────────────────────── */
+.access-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(900px 520px at 50% 18%, rgba(255, 255, 255, .92), transparent 70%),
+    linear-gradient(180deg, #eef3f6, #dfe8ee);
+  color: #203c50;
+  font-family: Consolas, "Cascadia Mono", "Microsoft YaHei", monospace;
+  transition: opacity .55s ease, visibility .55s ease;
+}
+.access-gate.granted {
+  opacity: 0;
+  visibility: hidden;
+}
+.gate-card {
+  position: relative;
+  width: min(620px, 90vw);
+  padding: 26px 30px 22px;
+  background: rgba(249, 251, 252, .92);
+  border: 1px solid rgba(32, 60, 80, .16);
+  box-shadow: 0 22px 60px rgba(32, 60, 80, .12), inset 0 1px 0 #fff;
+  text-align: center;
+}
+.gate-card::before,
+.gate-card::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border: 1px solid rgba(157, 138, 85, .75);
+}
+.gate-card::before { left: -1px; top: -1px; border-right: 0; border-bottom: 0; }
+.gate-card::after { right: -1px; bottom: -1px; border-left: 0; border-top: 0; }
+.gate-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 10px;
+  letter-spacing: .18em;
+  color: #5c7a8c;
+}
+.gate-ring {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  margin: 16px auto 0;
+}
+.gate-ring svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+.ring-track {
+  fill: none;
+  stroke: #d7e2ea;
+  stroke-width: 6;
+}
+.ring-fill {
+  fill: none;
+  stroke: #2f7fa8;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-dasharray: 326.7;
+  stroke-dashoffset: 326.7;
+  transition: stroke-dashoffset .2s linear;
+}
+.gate-pct {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+  letter-spacing: .04em;
+  color: #173850;
+}
+.gate-title {
+  margin-top: 12px;
+  font-size: 22px;
+  letter-spacing: .16em;
+  color: #173850;
+}
+.gate-sub {
+  margin-top: 4px;
+  font-size: 10px;
+  letter-spacing: .24em;
+  color: #6a8798;
+}
+.gate-log {
+  margin-top: 16px;
+  min-height: 96px;
+  text-align: left;
+  font-size: 12px;
+  line-height: 1.95;
+  color: #3f5d70;
+}
+.gate-log p {
+  margin: 0;
+  opacity: 0;
+  transform: translateY(3px);
+  transition: opacity .25s ease, transform .25s ease;
+}
+.gate-log p.on {
+  opacity: 1;
+  transform: none;
+}
+.gate-log .ok {
+  color: #9d8a55;
+}
+.gate-foot {
+  margin-top: 12px;
+  text-align: left;
+  font-size: 11px;
+  letter-spacing: .14em;
+  color: #5c7a8c;
+}
+html.access-gate-active,
+html.access-gate-active body {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .access-gate { transition: none; }
+  .gate-log p { transition: none; }
+}
