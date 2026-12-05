@@ -1,0 +1,39 @@
+/* 检索面板升级：高亮 + 最近检索 */
+#results mark {
+  background: rgba(216, 196, 138, .45);
+  color: #173850;
+  padding: 0 1px;
+  border-radius: 2px;
+}
+.recent-search {
+  margin: 2px 0 10px;
+}
+.recent-search .rs-title {
+  margin: 0 0 6px;
+  font-family: Consolas, monospace;
+  font-size: 10px;
+  letter-spacing: .16em;
+  color: #6a8798;
+}
+.recent-search .rs-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.recent-search button {
+  padding: 3px 8px;
+  border: 1px solid rgba(32, 60, 80, .16);
+  border-radius: 2px;
+  background: #fff;
+  color: #3f5d70;
+  font-family: Consolas, monospace;
+  font-size: 11px;
+  cursor: pointer;
+}
+.recent-search button:hover {
+  border-color: var(--term-cyan, #2f8fa8);
+  color: var(--term-cyan, #2f8fa8);
+}
+@media print {
+  .recent-search { display: none; }
+}

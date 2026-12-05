@@ -1,0 +1,39 @@
+.planet-wrap .sat-chain {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/* 轨道：虚线，读作卫星沿轨道排成的链 */
+.sat-chain .orbit {
+  fill: none;
+  stroke: rgba(170, 212, 232, .30);
+  stroke-width: .2;
+  stroke-dasharray: 1.1 1.5;
+}
+.sat-chain .orbit.accent {
+  stroke: rgba(232, 220, 174, .44);
+}
+
+/* 后半圈整体压暗，并由遮罩在星球轮廓内隐藏 */
+.sat-chain .orbit-back {
+  opacity: .5;
+}
+
+/* 卫星 */
+.sat-chain .sat {
+  fill: #d8eef7;
+}
+.sat-chain .sat.accent {
+  fill: #efe2b4;
+}
+.sat-chain .sat-halo {
+  fill: rgba(120, 200, 225, .14);
+}
+
+@media print {
+  .sat-chain { display: none; }
+}

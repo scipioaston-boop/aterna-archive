@@ -1,0 +1,227 @@
+/* ─────────────────────────────────────────────
+   埃特曼南基塔终端 · 站点视觉层
+   保留灰蓝白，往信息终端方向做质感
+   ───────────────────────────────────────────── */
+:root {
+  --term-cyan: #2f8fa8;
+  --term-gold: #9d8a55;
+  --term-grid: rgba(32, 60, 80, .045);
+}
+
+/* 蓝图网格底 */
+body {
+  background-image:
+    linear-gradient(var(--term-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--term-grid) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-attachment: fixed;
+}
+
+/* 极淡扫描线 */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9990;
+  background: repeating-linear-gradient(0deg, rgba(32, 60, 80, .022) 0 1px, transparent 1px 4px);
+}
+
+/* 顶栏：细金线 */
+.topbar {
+  border-bottom: 1px solid rgba(32, 60, 80, .14);
+  box-shadow: inset 0 -1px 0 rgba(157, 138, 85, .22), 0 1px 0 rgba(255, 255, 255, .55);
+}
+
+/* 等宽标签 */
+.eyebrow,
+kbd,
+.atlas-controls,
+.atlas-footer,
+.chapter-rail a,
+.plate-title {
+  font-family: Consolas, "Cascadia Mono", "Microsoft YaHei", monospace;
+}
+.eyebrow {
+  color: var(--term-cyan);
+  letter-spacing: .22em;
+}
+kbd {
+  color: var(--term-gold);
+}
+
+/* 章节侧栏：终端索引 */
+.chapter-rail {
+  border-right: 1px solid rgba(32, 60, 80, .12);
+}
+.chapter-rail a {
+  color: var(--muted);
+}
+.chapter-rail a:hover {
+  color: var(--term-cyan);
+}
+
+/* 章节条目里的“阅读档案”做成终端小标签 */
+.chapter-links a span {
+  align-self: center;
+  flex: none;
+  font-family: Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: .06em;
+  color: var(--term-cyan);
+  border: 1px solid rgba(47, 143, 168, .32);
+  padding: 1px 6px;
+  border-radius: 2px;
+  opacity: .85;
+  white-space: nowrap;
+}
+
+/* 首屏四角括号 */
+.orbit-cover {
+  position: relative;
+}
+.orbit-cover::before,
+.orbit-cover::after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--term-gold);
+  pointer-events: none;
+  z-index: 3;
+}
+.orbit-cover::before {
+  left: 20px;
+  top: 20px;
+  border-right: 0;
+  border-bottom: 0;
+}
+.orbit-cover::after {
+  right: 20px;
+  bottom: 20px;
+  border-left: 0;
+  border-top: 0;
+}
+
+/* 首屏标题微光 */
+.cover-type h1 {
+  text-shadow: 0 0 26px rgba(47, 143, 168, .16);
+}
+
+/* 图表面板角标 */
+.graph-panel {
+  position: relative;
+}
+.graph-panel::before,
+.graph-panel::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--term-gold);
+  pointer-events: none;
+  z-index: 2;
+}
+.graph-panel::before {
+  left: -1px;
+  top: -1px;
+  border-right: 0;
+  border-bottom: 0;
+}
+.graph-panel::after {
+  right: -1px;
+  bottom: -1px;
+  border-left: 0;
+  border-top: 0;
+}
+
+/* 星图区：缓慢扫过的光带 */
+.atlas-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background: linear-gradient(180deg, transparent 0%, rgba(99, 200, 224, .07) 50%, transparent 100%);
+  background-size: 100% 200%;
+  animation: stageScan 8s linear infinite;
+}
+@keyframes stageScan {
+  0% { background-position: 0 -100%; }
+  100% { background-position: 0 100%; }
+}
+
+/* 按钮方一点，更像终端 */
+.primary,
+.search-open,
+.atlas-switch button,
+.locate {
+  border-radius: 2px;
+}
+
+/* 表头 */
+th {
+  letter-spacing: .06em;
+}
+
+/* 节点详情 */
+.node-detail {
+  border-top-color: var(--term-cyan);
+}
+
+/* 页脚 */
+footer {
+  border-top: 1px solid rgba(32, 60, 80, .12);
+}
+
+/* 目录已读 / 最近查阅 */
+.chapter-links a.is-read { color: #4f6b7c; }
+.chapter-links a.is-read span { color: #5c8a9a; border-color: rgba(92, 138, 154, .42); }
+.recent-read {
+  margin: 4px 0 22px;
+  padding: 12px 14px;
+  border: 1px solid rgba(32, 60, 80, .12);
+  border-radius: 2px;
+  background: rgba(255, 255, 255, .5);
+}
+.recent-title {
+  margin: 0 0 8px;
+  font-family: Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: .16em;
+  color: #6a8798;
+}
+.recent-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.recent-links a {
+  padding: 4px 9px;
+  border: 1px solid rgba(32, 60, 80, .14);
+  border-radius: 2px;
+  color: #3f5d70;
+  font-size: 12.5px;
+}
+.recent-links a:hover { border-color: var(--term-cyan); color: var(--term-cyan); }
+
+/* 节点详情 / 时差表终端化 */
+.node-detail h2 {
+  letter-spacing: -.01em;
+}
+.time-section h2 {
+  font-family: Consolas, monospace;
+  letter-spacing: .05em;
+}
+.time-section td:nth-child(2),
+.time-section td:nth-child(3) {
+  font-family: Consolas, monospace;
+}
+.time-section tbody tr:hover {
+  background: rgba(47, 143, 168, .05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atlas-stage::after { animation: none; }
+}
+
+@media print {
+  body::after,
+  .atlas-stage::after { display: none; }
+}
