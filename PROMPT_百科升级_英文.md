@@ -112,14 +112,14 @@ Characters:
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\艾克缇娅_AEr.docx`
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\妮希尔_AEr.docx`
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\Solar_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\诺伊亚_AEr.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\诺伊娅_AEr.docx`
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\天宫崎纱_AEr.docx`
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\黑川琳赫_AEr.docx`
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\亚久莉雅_AEr.docx`
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\江仲伊夏子_AEr.docx`
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\阿莱西娅_AEr.docx`
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\伊洛丝_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\清水零_AEr.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\澪_AEr.docx`
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\仿生人群体_AEr.docx`
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\角色与战斗_AEr.docx`
 
