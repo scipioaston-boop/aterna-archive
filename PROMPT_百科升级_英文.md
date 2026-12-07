@@ -96,48 +96,48 @@ Add a **time-zone reference** concept: all local times are computed **relative t
 Use these to: (a) extract accurate copy, (b) build the node map, (c) fill the sidebar metadata, (d) add any missing encyclopedia entries.
 
 Primary master:
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\主典引导\设定集_AEr.docx`  ← **the single authority**
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\主典引导\索引_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\主典引导\创作手册_AEr.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\主典引导\《AEr：设定集》.docx`  ← **the single authority**
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\主典引导\《AEr：索引》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\主典引导\《AEr：创作手册》.docx`
 
 World architecture:
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\世界架构\世界基础_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\世界架构\星素与协议_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\世界架构\三身一志_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\世界架构\城市_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\世界架构\行政货币_AEr.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\世界架构\《AEr：世界基础》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\世界架构\《AEr：星素与协议》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\世界架构\《AEr：三身一志》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\世界架构\《AEr：城市》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\世界架构\《AEr：行政货币》.docx`
 
 Characters:
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\人物索引_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\艾克缇娅_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\妮希尔_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\Solar_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\诺伊娅_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\天宫崎纱_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\黑川琳赫_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\亚久莉雅_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\江仲伊夏子_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\阿莱西娅_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\伊洛丝_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\澪_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\仿生人群体_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\角色与战斗_AEr.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：人物索引》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：艾克缇娅》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：妮希尔》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：Solar》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：诺伊娅》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：天宫崎纱》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：黑川琳赫》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：亚久莉雅》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：江仲伊夏子》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：阿莱西娅》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：伊洛丝》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：澪》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：仿生人群体》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\人物设定\《AEr：角色与战斗》.docx`
 
 Factions & narrative:
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\势力与叙事\势力_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\势力与叙事\轻反乌托邦_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\势力与叙事\结构_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\势力与叙事\终局_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\势力与叙事\一致性_AEr.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\势力与叙事\《AEr：势力》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\势力与叙事\《AEr：轻反乌托邦》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\势力与叙事\《AEr：结构》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\势力与叙事\《AEr：终局》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\势力与叙事\《AEr：一致性》.docx`
 
 Prequel & Aperta:
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\前传设定\前传设定说明.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\前传设定\阿佩尔塔_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\前传设定\艾克缇娅_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\前传设定\妮希尔_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\前传设定\世界基础_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\阿佩尔塔设定\阿佩尔塔_AEr.docx`
-- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\阿佩尔塔设定\城市图标注_AEr.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\前传设定\《AEr：阿佩尔塔》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\前传设定\《AEr：艾克缇娅》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\前传设定\《AEr：妮希尔》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\前传设定\《AEr：世界基础》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\阿佩尔塔设定\《AEr：阿佩尔塔》.docx`
+- `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\阿佩尔塔设定\《AEr：城市图标注》.docx`
 
 Compilations (use only to cross-check, the per-topic files above win on conflict):
 - `C:\Users\Coffee小馒头\Desktop\Astra Error 储存单元\《Astra Error》设定正典.docx`
